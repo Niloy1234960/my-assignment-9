@@ -1,0 +1,366 @@
+[
+  {
+    "image": "https://i.ibb.co/qMzqJ1mR/Feeling-overwhelmed-with-your.jpg",
+    "title": "TaskFlow",
+    "companyName": "FlowSoft Inc.",
+    "id": 1,
+    "description": "A productivity app to organize your tasks efficiently.",
+    "size": 42,
+    "reviews": 1250,
+    "ratingAvg": 4.5,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 520 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/pvJDQBKP/From-ancient-wellness-scrolls-to-today-s-digital.jpg",
+    "title": "FitLife Tracker",
+    "companyName": "Wellness Co.",
+    "id": 2,
+    "description": "Track workouts, calories, and reach your fitness goals.",
+    "size": 65,
+    "reviews": 890,
+    "ratingAvg": 4.2,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 340 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/zHnjBFQC/1e95fac9-3e56-402b-b9eb-8f010dd80916.jpg",
+    "title": "NoteEase",
+    "companyName": "SmartApps Ltd.",
+    "id": 3,
+    "description": "A clean, minimal note-taking app for quick ideas.",
+    "size": 25,
+    "reviews": 470,
+    "ratingAvg": 4.0,
+    "downloads": 120000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 90 },
+      { "name": "4 star", "count": 150 },
+      { "name": "5 star", "count": 150 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/xqQsFjKg/a795f940-89d5-45ed-90a7-37cbc264fee0.jpg",
+    "title": "PhotoCraft",
+    "companyName": "PixelWorks",
+    "id": 4,
+    "description": "Advanced photo editing tools with AI enhancements.",
+    "size": 120,
+    "reviews": 2600,
+    "ratingAvg": 4.8,
+    "downloads": 980000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1830 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/zWcbb5m5/Ma-trise-ton-budget-avec-l-gance-D-couvre.jpg",
+    "title": "BudgetMate",
+    "companyName": "FinTrackers",
+    "id": 5,
+    "description": "Manage expenses and track your monthly savings.",
+    "size": 38,
+    "reviews": 760,
+    "ratingAvg": 4.3,
+    "downloads": 410000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 220 },
+      { "name": "5 star", "count": 310 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/9mScCZjj/9f4684b0-2674-42ab-a0dc-b9b2ff60c1ae.jpg",
+    "title": "MindSpace",
+    "companyName": "RelaxTech",
+    "id": 6,
+    "description": "Meditation and sleep sounds for better mental health.",
+    "size": 55,
+    "reviews": 1340,
+    "ratingAvg": 4.6,
+    "downloads": 670000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 790 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/Kp78BbFv/d7ae0d9f-f1ca-4dad-9aef-474d29fe7d4e.jpg",
+    "title": "StudyPro",
+    "companyName": "EduSphere",
+    "id": 7,
+    "description": "AI study planner and flashcard creator for students.",
+    "size": 49,
+    "reviews": 980,
+    "ratingAvg": 4.4,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 440 }
+    ]
+  },
+
+  {
+    "image": "https://i.ibb.co/CpX4CR9L/time.jpg",
+    "title": "TimeHero",
+    "companyName": "Focusware",
+    "id": 8,
+    "description": "Smart time management app that prioritizes your daily tasks.",
+    "size": 58,
+    "reviews": 880,
+    "ratingAvg": 4.4,
+    "downloads": 360000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 290 },
+      { "name": "5 star", "count": 365 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/fdtf6Phc/Image-free-Royalty-1.jpg",
+    "title": "TuneForge",
+    "companyName": "SoundLab Studios",
+    "id": 9,
+    "description": "AI-powered music creation app for composers and hobbyists.",
+    "size": 110,
+    "reviews": 1450,
+    "ratingAvg": 4.7,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 700 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/4RLwchqD/04eb98a6-dcec-4878-8ce9-96e6bdbc84d5.jpg",
+    "title": "CookMate",
+    "companyName": "KitchenHub",
+    "id": 10,
+    "description": "Save recipes, plan meals, and generate grocery lists easily.",
+    "size": 60,
+    "reviews": 940,
+    "ratingAvg": 4.3,
+    "downloads": 330000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 380 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/s4hVN3k/bb31dd6d-13ff-4f15-9885-4f19aab54a45.jpg",
+    "title": "HomeSync",
+    "companyName": "Domotics Ltd.",
+    "id": 11,
+    "description": "Control all your smart home devices from one app.",
+    "size": 90,
+    "reviews": 1220,
+    "ratingAvg": 4.5,
+    "downloads": 690000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 360 },
+      { "name": "5 star", "count": 510 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/0pztSZKM/d7ee2289-018c-4e89-9a8b-edbf32125d24.jpg",
+    "title": "LingoLift",
+    "companyName": "PolyTech Apps",
+    "id": 12,
+    "description": "Interactive AI tutor for learning new languages fast.",
+    "size": 72,
+    "reviews": 1600,
+    "ratingAvg": 4.6,
+    "downloads": 820000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 930 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/qZFLzMW/Anime-Group.jpg",
+    "title": "TripNest",
+    "companyName": "WanderLabs",
+    "id": 13,
+    "description": "Plan, book, and manage your travel itinerary in one place.",
+    "size": 85,
+    "reviews": 2100,
+    "ratingAvg": 4.7,
+    "downloads": 940000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 220 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1170 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/LhYNr5Mv/a73666fe-e04d-4922-8f65-b939028ccee3.jpg",
+    "title": "InvestIQ",
+    "companyName": "MarketMinds",
+    "id": 14,
+    "description": "AI insights and analytics for smarter stock investing.",
+    "size": 96,
+    "reviews": 1870,
+    "ratingAvg": 4.5,
+    "downloads": 880000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 900 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/tMDXv5t7/a3adfa8c-6546-4081-8db4-e4ebcd778af0.jpg",
+    "title": "WriteWise",
+    "companyName": "WordCraft AI",
+    "id": 15,
+    "description": "AI writing assistant for blogs, essays, and creative work.",
+    "size": 68,
+    "reviews": 1560,
+    "ratingAvg": 4.6,
+    "downloads": 730000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 420 },
+      { "name": "5 star", "count": 820 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/4RBZTVfW/5e773027-c17c-4ea9-ba78-0772efb946cb.jpg",
+    "title": "SketchPad+",
+    "companyName": "Artify Labs",
+    "id": 16,
+    "description": "Digital drawing and illustration app for artists and designers.",
+    "size": 130,
+    "reviews": 2680,
+    "ratingAvg": 4.8,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 210 },
+      { "name": "4 star", "count": 550 },
+      { "name": "5 star", "count": 1719 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/bR1sHbW7/e6a8d437-152b-46f8-a07c-b294f5afff05.jpg",
+    "title": "SkyCast",
+    "companyName": "WeatherNova",
+    "id": 17,
+    "description": "Accurate weather forecasts with beautiful live widgets.",
+    "size": 47,
+    "reviews": 930,
+    "ratingAvg": 4.2,
+    "downloads": 410000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 260 },
+      { "name": "5 star", "count": 350 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/z1mH1Fc/4f7363b4-362c-4658-a241-f0c727162f02.jpg",
+    "title": "ReadHaven",
+    "companyName": "LitWorld",
+    "id": 18,
+    "description": "Your digital library for books, audiobooks, and magazines.",
+    "size": 84,
+    "reviews": 1250,
+    "ratingAvg": 4.5,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 380 },
+      { "name": "5 star", "count": 500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/m51xJtdR/d7eee0a1-6feb-4848-bf35-79a00ada37ed.jpg",
+    "title": "NutriPal",
+    "companyName": "HealthSync",
+    "id": 19,
+    "description": "Personalized diet planner with nutrition insights.",
+    "size": 70,
+    "reviews": 980,
+    "ratingAvg": 4.3,
+    "downloads": 450000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 280 },
+      { "name": "5 star", "count": 450 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/5ybVGfq/Arifinzainal1728-Freepik.jpg",
+    "title": "FlexZen",
+    "companyName": "MoveWell Studios",
+    "id": 20,
+    "description": "Yoga, stretching, and mobility training for all levels.",
+    "size": 61,
+    "reviews": 1120,
+    "ratingAvg": 4.6,
+    "downloads": 580000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 330 },
+      { "name": "5 star", "count": 510 }
+    ]
+  }
+ 
+
+]
+  
